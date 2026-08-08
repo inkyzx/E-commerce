@@ -2,8 +2,31 @@
     margin: 0;
     padding: 0;
     border: 0;
-
     box-sizing: border-box;
     font-family: 'Inter', Arial, sans-serif;
+    line-height: auto;
 }
 
+:root {
+    --color-primary: #B0CB1F;
+    --color-white: #FFFFFF;
+    --color-black: #333231;
+
+    --font-size-h1: 60px;
+    --font-weight-h1: 700;
+
+    --font-size-h2: 48px;
+    --font-weight-h2: 700;
+
+    --font-size-h3: 40px;
+    --font-weight-h3: 700;
+
+    --font-size-h4: 25px;
+    --font-weight-h4: 700;
+
+    --font-size-body: 16px;
+    --font-weight-body: 400;
+
+    --font-size-button: 16px;
+    --font-weight-button: 500;
+}
